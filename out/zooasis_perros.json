@@ -1,0 +1,102 @@
+[
+  {
+    "nombre": "Perilla",
+    "sexo": "Hembra",
+    "edad": "3 años",
+    "tamano": "Mediano Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/perilla/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Poco",
+    "sexo": "Macho",
+    "edad": "1 año",
+    "tamano": "Mediano Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/poco/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Chula",
+    "sexo": "Hembra",
+    "edad": "4 Años",
+    "tamano": "Mediana Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/chula/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Mulan",
+    "sexo": "Hembra",
+    "edad": "1 año",
+    "tamano": "Grande+ Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/mulan-2/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Pepita",
+    "sexo": "Hembra",
+    "edad": "3 años",
+    "tamano": "Mediana Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/pepita/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Pepe",
+    "sexo": "Macho",
+    "edad": "3 años",
+    "tamano": "Mediano Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/pepe/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Cocote",
+    "sexo": "Macho",
+    "edad": "3 años",
+    "tamano": "Mediano + Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/cocote/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Dobita",
+    "sexo": "Hembra",
+    "edad": "1 año",
+    "tamano": "Mediano + Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/dobita/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Pipi",
+    "sexo": "Macho",
+    "edad": "1 año",
+    "tamano": "Grande Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/pipi/",
+    "descripcion": null,
+    "imagenes": null
+  },
+  {
+    "nombre": "Mami",
+    "sexo": "Hembra",
+    "edad": "2 año",
+    "tamano": "Mediano Leer más »",
+    "fecha_publicacion": null,
+    "url_ficha": "https://zooasis.org/mami/",
+    "descripcion": null,
+    "imagenes": null
+  }
+]
